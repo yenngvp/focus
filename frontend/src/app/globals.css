@@ -1,0 +1,76 @@
+/* ─── Light theme tokens ─── */
+:root {
+  --bg:            #f8f5ff;
+  --surface:       #ffffff;
+  --surface-low:   #f1efff;
+  --input-bg:      #f1efff;
+  --text:          #272b51;
+  --text-2:        #70749e;
+  --text-3:        #a6aad7;
+  --border:        rgba(166, 170, 215, 0.15);
+  --nav-bg:        #ffffff;
+  --nav-border:    rgba(39, 43, 81, 0.06);
+  --nav-act-bg:    #ffffff;
+  --nav-act:       #0052cf;
+  --nav-inact:     #a6aad7;
+  --accent:        #0052cf;
+  --card-done:     #ced1ff;
+  --badge-low-bg:  #f1efff;   --badge-low-c:    #70749e;
+  --badge-med-bg:  #e8eeff;   --badge-med-c:    #0052cf;
+  --badge-hi-bg:   #fde8e8;   --badge-hi-c:     #ba1a1a;
+  --danger-bg:     #fde8e8;   --danger-text:    #ba1a1a;
+}
+
+/* ─── Dark theme tokens ─── */
+html.dark {
+  --bg:            #0d1117;
+  --surface:       #161b22;
+  --surface-low:   #1c2333;
+  --input-bg:      #1c2333;
+  --text:          #e6edf3;
+  --text-2:        #8b949e;
+  --text-3:        #6e7681;
+  --border:        rgba(240, 246, 252, 0.1);
+  --nav-bg:        #161b22;
+  --nav-border:    rgba(240, 246, 252, 0.08);
+  --nav-act-bg:    rgba(88, 166, 255, 0.12);
+  --nav-act:       #58a6ff;
+  --nav-inact:     rgba(230, 237, 243, 0.4);
+  --accent:        #58a6ff;
+  --card-done:     rgba(88, 166, 255, 0.08);
+  --badge-low-bg:  rgba(139, 148, 158, 0.15); --badge-low-c:  #8b949e;
+  --badge-med-bg:  rgba(88, 166, 255, 0.15);  --badge-med-c:  #58a6ff;
+  --badge-hi-bg:   rgba(248, 81, 73, 0.15);   --badge-hi-c:   #f85149;
+  --danger-bg:     rgba(248, 81, 73, 0.1);    --danger-text:  #f85149;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  background-color: var(--bg);
+  transition: background-color 0.2s ease;
+}
+
+body {
+  min-height: 100%;
+  background-color: transparent;
+  color: var(--text);
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  overscroll-behavior: none;
+  transition: color 0.2s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-manrope), Manrope, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--surface-low); }
+::-webkit-scrollbar-thumb { background: var(--text-3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-2); }
